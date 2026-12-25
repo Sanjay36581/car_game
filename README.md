@@ -2,6 +2,16 @@
 
 Sancar Racing is a browser-based arcade driving game built with Python and Streamlit. Race through bright daytime roads or a moonlit night scene, dodge oncoming traffic, and see how far you can travel.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/start_game.png" alt="Sancar Racing day mode start screen" width="48%">
+  <img src="screenshots/playing_game.png" alt="Sancar Racing daytime gameplay" width="48%">
+</p>
+<p align="center">
+  <img src="screenshots/Night_mode.png" alt="Sancar Racing night mode gameplay" width="80%">
+</p>
+
 ## Requirements
 
 - Python 3.12
